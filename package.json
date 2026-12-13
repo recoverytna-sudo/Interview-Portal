@@ -1,0 +1,10 @@
+{
+  "name": "interview-portal-backend",
+  "version": "1.0.0",
+  "description": "Interview Portal API with Google Sheets and Nextcloud WebDAV",
+  "main": "api/index.js",
+  "dependencies": {
+    "express": "^4.19.2",
+    "googleapis": "^144.0.0"
+  }
+}
